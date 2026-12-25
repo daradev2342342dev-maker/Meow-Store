@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0a53a"/>
+      <stop offset="1" stop-color="#5a3406"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.75" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#fff3c4" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fff3c4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+  <g opacity="0.16" fill="none" stroke="#ffffff" stroke-width="2">
+    <circle cx="980" cy="210" r="150"/><circle cx="980" cy="210" r="200"/><circle cx="980" cy="210" r="250"/>
+    <circle cx="980" cy="210" r="300"/>
+  </g>
+  <text x="80" y="195" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="86" fill="#ffffff">CLASH OF CLANS</text>
+  <text x="82" y="255" font-family="Arial, sans-serif" font-weight="600" font-size="30" fill="#fff3c4">Instant top-up &#183; Automated delivery &#183; 24/7</text>
+  <rect x="82" y="296" width="250" height="52" rx="26" fill="#fff3c4"/>
+  <text x="207" y="331" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="24" fill="#101010">TOP UP NOW</text>
+</svg>

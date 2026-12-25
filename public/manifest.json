@@ -1,0 +1,64 @@
+{
+  "name": "MEOW STORE - Instant Game Top-Up & Digital Products",
+  "short_name": "MEOW STORE",
+  "start_url": "/",
+  "id": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#180415",
+  "theme_color": "#ec4899",
+  "description": "Fast & secure instant automated game top-ups for Mobile Legends, Free Fire, PUBG Mobile, and Roblox in Cambodia via ABA PayWay and Bakong KHQR.",
+  "categories": ["games", "shopping", "entertainment", "utilities"],
+  "lang": "km-KH",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/assets/genz-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/genz-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/gz-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/gz-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Mobile Legends Top-Up",
+      "short_name": "MLBB",
+      "description": "Instant Mobile Legends Diamonds Reload",
+      "url": "/game/mobile-legends",
+      "icons": [{ "src": "/assets/games/mobile-legends.png", "sizes": "128x128" }]
+    },
+    {
+      "name": "Free Fire Top-Up",
+      "short_name": "Free Fire",
+      "description": "Instant Free Fire Diamonds Reload",
+      "url": "/game/free-fire-kh",
+      "icons": [{ "src": "/assets/games/free-fire-kh.png", "sizes": "128x128" }]
+    },
+    {
+      "name": "Track My Order",
+      "short_name": "Track Order",
+      "description": "Check real-time order delivery status",
+      "url": "/track",
+      "icons": [{ "src": "/assets/genz-logo.png", "sizes": "128x128" }]
+    }
+  ]
+}

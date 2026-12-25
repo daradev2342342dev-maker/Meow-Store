@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/assets/genz-logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <title>MEOW STORE - Instant Game Top-Up & Digital Products</title>
+    <meta name="description" content="Top up Mobile Legends, Free Fire, PUBG Mobile, Roblox, and Genshin Impact instantly with MEOW STORE via CutLuy and Bakong KHQR. Fast, secure, and automated 24/7." />
+    
+    <!-- PWA Web App Manifest & Theme Settings -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#ec4899" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="MEOW STORE" />
+    
+    <!-- iOS Web App Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="MEOW STORE" />
+    <link rel="apple-touch-icon" href="/assets/genz-logo.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="/assets/genz-logo.png" />
+
+    <!-- Google Fonts: Inter & Kantumruy Pro for Khmer Language -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Kantumruy+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-[#180415] text-slate-100 antialiased selection:bg-pink-500 selection:text-white min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      // Service Worker: Unregister on localhost development, register in production
+      if ('serviceWorker' in navigator) {
+        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+          navigator.serviceWorker.getRegistrations().then((registrations) => {
+            for (const reg of registrations) {
+              reg.unregister();
+            }
+          });
+        } else {
+          window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js')
+              .then((reg) => {
+                console.log('Meow store Service Worker active with scope:', reg.scope);
+              })
+              .catch((err) => {
+                console.warn('Service Worker registration skipped:', err);
+              });
+          });
+        }
+      }
+    </script>
+  </body>
+</html>
