@@ -19,9 +19,13 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Bypass API, uploads, vite internal files, and dev server sockets
+  // Let the browser handle OAuth callbacks and cross-origin resources directly.
   const url = new URL(event.request.url);
   if (
+    url.origin !== self.location.origin ||
+    ['/login', '/admin/login', '/customer-login'].includes(url.pathname) ||
+    url.searchParams.has('code') ||
+    url.searchParams.has('error') ||
     url.pathname.startsWith('/api') ||
     url.pathname.startsWith('/uploads') ||
     url.pathname.startsWith('/@') ||

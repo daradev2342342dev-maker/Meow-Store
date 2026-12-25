@@ -31,7 +31,10 @@ export const AdminLoginPage = () => {
       finishGoogleLogin(code, googleLogin, adminOnly)
         .then(() => navigate(destination, {replace:true}))
         .catch(err => {
-          setError(err.response?.data?.message || err.message || 'Unable to verify this account.');
+          const unavailable = err.code === 'ERR_NETWORK' || err.response?.status === 503;
+          setError(unavailable
+            ? 'Could not reach the store login service. Please try signing in again in a moment.'
+            : err.response?.data?.message || err.message || 'Unable to verify this account.');
           setBusy(false);
         });
     } else if (isAdmin) navigate(destination, {replace:true});
